@@ -4,6 +4,11 @@
 
 Designed and maintained by **FilthyHeathen**, this addon bridges **Classic 1–60 gameplay mechanics** with the **Modern WoW widget & client architecture**, delivering zero-bleed-through high-contrast UI panels, real-time character heuristic detection, race-accurate quest routing, role-tagged dungeon loot checklists, and one-click macro injection.
 
+### Official Download Mirrors
+* **CurseForge:** [https://www.curseforge.com/wow/addons/heathens-forever-guide](https://www.curseforge.com/wow/addons/heathens-forever-guide)
+* **Wago.io:** [https://addons.wago.io/addons/heathensforeverguide](https://addons.wago.io/addons/heathensforeverguide)
+* **GitHub Releases (`.zip`):** [https://github.com/FilthyHeathen/HeathensForeverGuide/releases/latest](https://github.com/FilthyHeathen/HeathensForeverGuide/releases/latest)
+
 ---
 
 ## Core Vision

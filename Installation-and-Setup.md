@@ -27,9 +27,13 @@ Always download the packaged **`HeathensForeverGuide.zip`** from the **[Official
 
 ## Method 2: Install via CurseForge or Wago.io
 
-Once listed on **CurseForge** or **Wago Addons**:
+You can download or auto-update **Heathen's Forever Guide** directly from **CurseForge** or **Wago Addons**:
 
-1. Open the **CurseForge App** or **Wago App**.
+* **CurseForge Page:** [https://www.curseforge.com/wow/addons/heathens-forever-guide](https://www.curseforge.com/wow/addons/heathens-forever-guide)
+* **Wago.io Page:** [https://addons.wago.io/addons/heathensforeverguide](https://addons.wago.io/addons/heathensforeverguide)
+
+### Using the Desktop App:
+1. Open the **CurseForge App** or **Wago App** (or visit the direct links above).
 2. Search for **Heathen's Forever Guide** (Author: `FilthyHeathen`).
 3. Click **Install** (Release Channel: `Stable`, Version: `v1.3.0`).
 4. The client manager will automatically extract `HeathensForeverGuide` into your `Interface\AddOns\` folder and track future updates.
