@@ -77,3 +77,33 @@ In `Engine/Profile.lua`, `HFG:GetPlayerRace()` inspects both `UnitRace("player")
   * Increases Nature/Frost resistance and slightly boosts Dodge/Agility avoidance against physical strikes.
 * **Keen Eyesight (Passive):**
   * Enhances ranged/spell precision and gathering awareness across elevated terrain.
+
+---
+
+## Essential Inventory Bag Quests (Levels 1–40)
+
+Inventory space is the single biggest bottleneck while leveling. The **Bag Quest Engine** (`Modules/Quests/BagQuests.lua`) dynamically surfaces all guaranteed starting zone 6-slot bag quests and high-value 8- to 14-slot bag upgrades filtered for your active race, faction, and class:
+
+### 1. Starting Zone 6-Slot Bag Quests (Levels 1–10)
+
+| Quest Name | Eligible Race(s) | Level | Zone | Quest Starter | Reward |
+| :--- | :--- | :---: | :--- | :--- | :--- |
+| **Book Return** | Human | 1 | Elwynn Forest | Marshal Dughan | 6-Slot Bag |
+| **Grund and Gozwin** | Dwarf, Gnome, Skyborne (Alliance) | 1 | Dun Morogh | Anvilmar | 6-Slot Bag |
+| **Soft Saber Pelts** | Night Elf | 1 | Teldrassil | Aldria | 6-Slot Bag |
+| **Sticks and Bones** | Undead | 1 | Tirisfal Glades | Eleanor Shackleton | 6-Slot Bag |
+| **Carry Your Weight** | Orc, Troll | 1 | Durotar | Furl Scornbrow | 6-Slot Bag |
+| **Grace of An'she and Mu'sha** | Tauren | 1 | Mulgore | Red Cloud Mesa | 6-Slot Bag |
+| **The Problem With Prideclaws** | Skyborne (Horde) | 1 | Zephras Isle | Shen'dar Highlands | 6-Slot Bag |
+
+### 2. Early & Mid-Level Bag Upgrades (Levels 10–40)
+
+| Quest Name | Faction / Class | Level | Zone | Reward Item | Capacity |
+| :--- | :--- | :---: | :--- | :--- | :---: |
+| **Poor Old Blanchy** | Alliance | 10 | Westfall | Old Blanchy's Feed Pouch | **8-Slot** |
+| **Captain Sander's Hidden Treasure** | Alliance | 14 | Westfall | Captain Sander's Booty Bag | **8-Slot** |
+| **Deviate Hides** | Both | 17 | The Barrens | Deviate Hide Pack | **10-Slot** |
+| **The Binding** | Warlock | 20 | The Barrens | Small Soul Pouch | **12-Slot** |
+| **Spidersilk Pouch Task** | Horde | 23 | Stonetalon / Ashenvale | Spidersilk Pouch | **12-Slot** |
+| **The Platinum Discs** | Both | 40 | Uldaman | Thawpelt Sack | **14-Slot** |
+
